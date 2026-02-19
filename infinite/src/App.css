@@ -1,0 +1,21 @@
+
+.list-container{
+  height: 100vh;
+   width: 100%;
+  overflow-y: auto;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge legacy */
+}
+
+.list-container::-webkit-scrollbar{
+  display: none; /* Chrome/Safari/Opera */
+}
+
+.list-item{
+  height: 100px;
+  width: 100px;
+  padding: 10px;
+  margin:10px;
+  border-bottom: 1px solid #eee;
+  background-color: #076185;
+}
